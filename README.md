@@ -24,15 +24,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.0.0-beta.9](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.0.0-beta.9)**, released December 27, 2026.
+**Latest: [v1.0.0-beta.10](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.0.0-beta.10)**, released December 28, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MediaTool_1.0.0-beta.9_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.9/1MediaTool_1.0.0-beta.9_aarch64.dmg) | 258 MB |
-| macOS, Intel | [`1MediaTool_1.0.0-beta.9_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.9/1MediaTool_1.0.0-beta.9_x64.dmg) | 274 MB |
-| Windows installer | [`1MediaTool_1.0.0-beta.9_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.9/1MediaTool_1.0.0-beta.9_x64-setup.exe) | 218 MB |
-| Linux, AppImage | [`1MediaTool_1.0.0-beta.9_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.9/1MediaTool_1.0.0-beta.9_amd64.AppImage) | 329 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.0.0-beta.9_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.9/1MediaTool_1.0.0-beta.9_amd64.deb) | 277 MB |
+| macOS, Apple silicon | [`1MediaTool_1.0.0-beta.10_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.10/1MediaTool_1.0.0-beta.10_aarch64.dmg) | 269 MB |
+| macOS, Intel | [`1MediaTool_1.0.0-beta.10_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.10/1MediaTool_1.0.0-beta.10_x64.dmg) | 287 MB |
+| Windows installer | [`1MediaTool_1.0.0-beta.10_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.10/1MediaTool_1.0.0-beta.10_x64-setup.exe) | 228 MB |
+| Linux, AppImage | [`1MediaTool_1.0.0-beta.10_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.10/1MediaTool_1.0.0-beta.10_amd64.AppImage) | 340 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.0.0-beta.10_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.0.0-beta.10/1MediaTool_1.0.0-beta.10_amd64.deb) | 290 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. On Windows, use the x64 setup `.exe`. It is not Authenticode-signed, so SmartScreen warns on first run: choose **More info**, then **Run anyway**. On Ubuntu or Debian the `.deb` is the simpler install; on other 64-bit distributions use the AppImage, which on Ubuntu 24.04 and later needs the `libfuse2t64` package first. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -40,16 +40,16 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1mediatool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.0.0-beta.9
+## What's new in 1.0.0-beta.10
 
-- **Pick the account an agent works on.** Design, Video, Audio and Capture now share two menus.
-- **Find a model faster.** Type to search the models, use the arrow keys, and star the ones you use most.
-- **Designing inside your own repo, on Windows.** Opening a repo on its own branch no longer needs Windows' Developer Mode.
-- **Only your files go into the branch.** The kit's stylesheets, the agent's brief and its notes were committed with your changes, and `.gitignore` was edited.
-- **File names with accents, brackets or dots are committed.** One such file made the whole turn fail to commit.
-- **Nothing is left out of a merge by surprise.** Edits from a turn that could not be committed go in with the next one, and the merge dialog can commit them.
+- **Dictate instead of typing.** Design's chat and Home have a microphone.
+- **Audio uses the same model.** Dictate works at once with a model another StoicSoft app has downloaded, and a model Audio has works in the other apps.
+- **Use a design with your agent straight from Home.** Right-click a design under Recent and choose Use with MCP.
+- **Accept all in Design knowledge.** One button takes the whole review queue, after asking you once.
+- **Capture has a new look and works like a desktop app.** The library, the recorder, the video editor and the screenshot editor are redrawn in light and dark.
+- **Pick what to record on the desktop.** Point at a window or a display, or draw an area and type its size.
 
-[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.0.0-beta.9)
+[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.0.0-beta.10)
 <!-- /release:notes -->
 
 ## Updates
