@@ -24,15 +24,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.1.0](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.0)**, released December 29, 2026.
+**Latest: [v1.1.1](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.1)**, released December 30, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MediaTool_1.1.0_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.0/1MediaTool_1.1.0_aarch64.dmg) | 270 MB |
-| macOS, Intel | [`1MediaTool_1.1.0_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.0/1MediaTool_1.1.0_x64.dmg) | 287 MB |
-| Windows installer | [`1MediaTool_1.1.0_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.0/1MediaTool_1.1.0_x64-setup.exe) | 228 MB |
-| Linux, AppImage | [`1MediaTool_1.1.0_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.0/1MediaTool_1.1.0_amd64.AppImage) | 340 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.1.0_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.0/1MediaTool_1.1.0_amd64.deb) | 290 MB |
+| macOS, Apple silicon | [`1MediaTool_1.1.1_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_aarch64.dmg) | 270 MB |
+| macOS, Intel | [`1MediaTool_1.1.1_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_x64.dmg) | 287 MB |
+| Windows installer | [`1MediaTool_1.1.1_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_x64-setup.exe) | 228 MB |
+| Linux, AppImage | [`1MediaTool_1.1.1_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_amd64.AppImage) | 340 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.1.1_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_amd64.deb) | 290 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. On Windows, use the x64 setup `.exe`. It is not Authenticode-signed, so SmartScreen warns on first run: choose **More info**, then **Run anyway**. On Ubuntu or Debian the `.deb` is the simpler install; on other 64-bit distributions use the AppImage, which on Ubuntu 24.04 and later needs the `libfuse2t64` package first. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -40,16 +40,13 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1mediatool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.1.0
+## What's new in 1.1.1
 
-- **Move everything from the old apps.** Settings → General has a new row for it.
-- **One License page, with the new prices.** 1MediaTool is $58, and each further device is now $20.
-- **Reaching a free limit says less.** A small window names the limit and the price, and your work stays as it is.
-- **Bringing your work in again adds to what you have.** Dictations and recordings made in an old app since are added beside the ones you made in 1MediaTool.
-- **Home's cards have their pictures.** A recording shows its first step or a frame of its film, a video shows its newest still, and a design whose picture failed takes the one its checks…
-- **Copy Image takes the board you right-clicked.** On a page with several boards, Copy Image, Download Image and Open Frame in New Window always gave the first one.
+- **Free for owners of the old apps, and the app now says so.** The window that brings in your work offered owners a discount on 1MediaTool.
+- **Nobody is told to renew when they don't have to.** If your year of updates has ended, the update window opens Settings → License instead of telling you to renew.
+- **The new stacks are listed without a connection too.** When our store can't be reached, Settings → License shows the prices the app came with.
 
-[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.0)
+[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.1)
 <!-- /release:notes -->
 
 ## Updates
