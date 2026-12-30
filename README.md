@@ -24,15 +24,15 @@
 ## Download
 
 <!-- release:download -->
-**Latest: [v1.1.1](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.1)**, released December 30, 2026.
+**Latest: [v1.2.0](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.2.0)**, released December 30, 2026.
 
 | Platform | Download | Size |
 |---|---|---|
-| macOS, Apple silicon | [`1MediaTool_1.1.1_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_aarch64.dmg) | 270 MB |
-| macOS, Intel | [`1MediaTool_1.1.1_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_x64.dmg) | 287 MB |
-| Windows installer | [`1MediaTool_1.1.1_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_x64-setup.exe) | 228 MB |
-| Linux, AppImage | [`1MediaTool_1.1.1_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_amd64.AppImage) | 340 MB |
-| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.1.1_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.1.1/1MediaTool_1.1.1_amd64.deb) | 290 MB |
+| macOS, Apple silicon | [`1MediaTool_1.2.0_aarch64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.2.0/1MediaTool_1.2.0_aarch64.dmg) | 262 MB |
+| macOS, Intel | [`1MediaTool_1.2.0_x64.dmg`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.2.0/1MediaTool_1.2.0_x64.dmg) | 279 MB |
+| Windows installer | [`1MediaTool_1.2.0_x64-setup.exe`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.2.0/1MediaTool_1.2.0_x64-setup.exe) | 225 MB |
+| Linux, AppImage | [`1MediaTool_1.2.0_amd64.AppImage`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.2.0/1MediaTool_1.2.0_amd64.AppImage) | 332 MB |
+| Linux, Debian and Ubuntu (.deb) | [`1MediaTool_1.2.0_amd64.deb`](https://github.com/stoicsoft/1mediatool-releases/releases/download/v1.2.0/1MediaTool_1.2.0_amd64.deb) | 282 MB |
 <!-- /release:download -->
 
 On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; both are signed and notarized. On Windows, use the x64 setup `.exe`. It is not Authenticode-signed, so SmartScreen warns on first run: choose **More info**, then **Run anyway**. On Ubuntu or Debian the `.deb` is the simpler install; on other 64-bit distributions use the AppImage, which on Ubuntu 24.04 and later needs the `libfuse2t64` package first. The `.app.tar.gz` files are what the in-app updater downloads.
@@ -40,13 +40,16 @@ On a Mac, pick the `aarch64` DMG for Apple silicon or the `x64` DMG for Intel; b
 Older versions are on the [Releases](https://github.com/stoicsoft/1mediatool-releases/releases) page.
 
 <!-- release:notes -->
-## What's new in 1.1.1
+## What's new in 1.2.0
 
-- **Free for owners of the old apps, and the app now says so.** The window that brings in your work offered owners a discount on 1MediaTool.
-- **Nobody is told to renew when they don't have to.** If your year of updates has ended, the update window opens Settings → License instead of telling you to renew.
-- **The new stacks are listed without a connection too.** When our store can't be reached, Settings → License shows the prices the app came with.
+- **Pick the coding agent, model and account on Home.** Your agents stand as tabs over the box, each with what is left of its limits.
+- **Choose your own keyboard shortcuts.** Settings → Shortcuts can now change, turn off or reset the keys that open Home, Design, Video, Audio, Capture and Settings, hide the sidebar, start a…
+- **The 3D scene editor keeps up with large scenes.** Selecting something or switching tools no longer rebuilds the whole scene.
+- **Sending a design to Video moves less data.** The picture or model goes over as it is instead of as text a third larger, and sends from different projects no longer wait for each other.
+- **Rendering in Video has less overhead.** Action shots hand their frames over in groups, a shot's reference images are prepared at the same time, and a cancelled render stops at the frame it…
+- **Less to install.** About 28 MB of sample files that only our own tests use are no longer inside the app.
 
-[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.1.1)
+[Full release notes](https://github.com/stoicsoft/1mediatool-releases/releases/tag/v1.2.0)
 <!-- /release:notes -->
 
 ## Updates
